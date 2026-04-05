@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nadine ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 34px;
+  margin-top: 30px;
+}
+
+.gift-btn {
+  background: white;
+  color: #ff4d6d;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.gift-btn:hover {
+  transform: scale(1.05);
+}
+
+.slideshow {
+  margin-top: 20px;
+  position: relative;
+  height: 300px;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.message {
+  margin-top: 25px;
+  background: rgba(255,255,255,0.2);
+  padding: 20px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  min-height: 200px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.cake {
+  font-size: 70px;
+  cursor: pointer;
+  margin-top: 25px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0) }
+  50% { transform: translateY(-10px) }
+}
+
+.balloon {
+  position: fixed;
+  bottom: -120px;
+  width: 40px;
+  height: 50px;
+  border-radius: 50%;
+  animation: float 10s infinite;
+  opacity: 0.7;
+}
+
+.balloon:after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 40px;
+  background: white;
+  left: 50%;
+  top: 50px;
+}
+
+.balloon:nth-child(1) { left: 10%; background: #ff6b6b; animation-duration: 9s; }
+.balloon:nth-child(2) { left: 30%; background: #ffd93d; animation-duration: 11s; }
+.balloon:nth-child(3) { left: 50%; background: #6bcB77; animation-duration: 8s; }
+.balloon:nth-child(4) { left: 70%; background: #4d96ff; animation-duration: 10s; }
+.balloon:nth-child(5) { left: 90%; background: #ff8fab; animation-duration: 12s; }
+
+@keyframes float {
+  0% { transform: translateY(0) }
+  100% { transform: translateY(-120vh) }
+}
+
+.heart {
+  position: fixed;
+  font-size: 22px;
+  animation: hearts 6s linear infinite;
+}
+
+@keyframes hearts {
+  0% { transform: translateY(100vh) scale(0) }
+  100% { transform: translateY(-10vh) scale(1.5) }
+}
+</style>
+</head>
+
+<body>
+
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+
+<div class="container">
+  <h1>🎂 Happy Birthday My Baby 🎂</h1>
+
+  <button class="gift-btn" onclick="openGift()">🎁 Open Your Birthday Gift</button>
+
+  <div id="surprise" style="display:none;">
+
+    <iframe style="border-radius:12px;margin-top:20px" 
+      src="https://open.spotify.com/embed/track/1Q7EgiMOuwDcB0PJC6AzON?utm_source=generator"
+      width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+    <div class="slideshow">
+      <div class="slide"><img src="photo1.jpg" alt="Photo 1"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Photo 2"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Photo 3"></div>
+    </div>
+
+    <div class="cake" onclick="blowCandles()">🎂</div>
+
+    <div class="message" id="text"></div>
+
+  </div>
+</div>
+
+<script>
+function openGift(){
+  document.getElementById("surprise").style.display = "block";
+  startSlides();
+  typeWriter();
+  fireworks();
+}
+
+let slideIndex = 0;
+function startSlides(){
+  showSlides();
+}
+
+function showSlides(){
+  let slides = document.getElementsByClassName("slide");
+  for(let i=0;i<slides.length;i++){
+    slides[i].style.opacity = 0;
+  }
+
+  slideIndex++;
+  if(slideIndex > slides.length){ slideIndex = 1; }
+
+  slides[slideIndex-1].style.opacity = 1;
+  setTimeout(showSlides,3000);
+}
+
+let message=`happy birthday my baby!!
+
+i just wanna say how thankful i am that i have you. we’ve already shared so many memories together — all the times we go out, our random trips, and the moments where we just laugh at each other for the smallest and dumbest things.
+
+i also love how kahit may small tampuhan tayo minsan, we always fix it right away. i think it’s because you’re literally the girl version of me. same energy, same humor, same way of understanding things. that’s why kahit nagkakainisan tayo minsan, we still end up laughing again after.
+
+thank you for being someone i can be comfortable with, someone who makes things fun and light, and someone who always matches my vibe. life feels better when i’m with you.
+
+happy birthday again baby. i hope today makes you really happy because you deserve it. i love you. 🤍`;
+
+let i=0;
+function typeWriter(){
+  if(i<message.length){
+    document.getElementById("text").innerHTML += message.charAt(i);
+    i++;
+    setTimeout(typeWriter,25);
+  }
+}
+
+setInterval(()=>{
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💖";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(Math.random()*3+3)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>{ heart.remove() },6000);
+},500);
+
+function fireworks(){
+  for(let i=0;i<120;i++){
+    let confetti=document.createElement("div");
+    confetti.style.position="fixed";
+    confetti.style.width="8px";
+    confetti.style.height="8px";
+    confetti.style.background="hsl("+Math.random()*360+"deg,100%,50%)";
+    confetti.style.left=Math.random()*100+"vw";
+    confetti.style.top="-10px";
+    confetti.style.opacity="0.9";
+    confetti.style.animation=`fall ${3+Math.random()*5}s linear`;
+    document.body.appendChild(confetti);
+  }
+
+  let style=document.createElement('style');
+  style.innerHTML=`
+  @keyframes fall{
+    to{
+      transform:translateY(110vh) rotate(360deg);
+    }
+  }`;
+  document.head.appendChild(style);
+}
+
+function blowCandles(){
+  alert("Make a wish Nadine 🎂✨");
+}
+</script>
+
+</body>
+</html>
